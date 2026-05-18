@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro",
+  "description": "A minimalist, high-contrast Pomodoro timer with SQLite persistence for tracking focus sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

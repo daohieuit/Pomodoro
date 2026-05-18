@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+@import "tailwindcss" source(none);
+
+@source "../index.html";
+@source "./**/*.{js,ts,jsx,tsx}";
+
+@theme {
+  --font-sans: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-timer: "clockicons", "Geist", sans-serif;
+  
+  --color-surface: #000000;
+  --color-accent: #00e38b;
+  --color-text-dim: rgba(226, 226, 226, 0.5);
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-[#e2e2e2] font-sans;
+  }
+}
+
+.font-timer {
+  font-family: var(--font-timer);
+}
+
